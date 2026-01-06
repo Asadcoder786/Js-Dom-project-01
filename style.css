@@ -1,0 +1,50 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+html,body {
+    height: 100%;
+    width: 100%
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: cornflowerblue;
+}
+#card{
+    height: 500px;
+    width: 300px;
+    border-radius: 10px;
+    background-color: #fff;
+    text-align: center;
+    font-weight: 650;
+}
+#card img {
+    height: 70%;
+    width: 100%;
+    padding: 10px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+
+}
+#card h4 {
+    color: red;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 10px 0px;
+}
+#card #btn-container button {
+    font-weight: 25px;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-size: 800;
+    background-color: cadetblue;
+    border: none;
+    color: #fff;
+    margin: 5px;
+    cursor: pointer;
+    
+}
